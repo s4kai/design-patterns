@@ -21,8 +21,4 @@ public class File {
     public void display() {
         iconType.render(x, y, name);
     }
-    
-    public String getName() {
-        return name;
-    }
 }
